@@ -1,4 +1,3 @@
-Welcome to the hello-world wiki!
 # An initial post on GitHub. 
 
 Installed Linux Mint. \
