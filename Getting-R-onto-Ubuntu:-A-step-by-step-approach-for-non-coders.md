@@ -17,3 +17,5 @@ Based on your Ubuntu distribution, go on the official R-Project website to check
 
 Back on `Terminal`, I copy-and-paste the code on the CRAN website
 > deb https://cloud.r-project.org/bin/linux/ubuntu bionic-cran35/ \
+> sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys E298A3A825C0D65DFD57CBB651716619E084DAB9
+
